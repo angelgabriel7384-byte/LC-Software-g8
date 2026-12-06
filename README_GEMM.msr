@@ -1,0 +1,59 @@
+{
+  "repository": "google-gemini/gemini-skills",
+  "title": "Gemini API skills",
+  "description": "A library of skills for the Gemini API, SDK and model interactions.",
+  "performance": {
+    "gemini_3_flash": "87%",
+    "gemini_3_1_pro": "96%"
+  },
+  "skills": [
+    {
+      "name": "gemini-api-dev",
+      "path": "skills/gemini-api-dev",
+      "focus": "Interactions API, Decisions API, Python & TypeScript SDKs"
+    },
+    {
+      "name": "gemini-api-cli",
+      "path": "skills/gemini-api-cli",
+      "focus": "Shell usage, media generation, file/YouTube analysis, --jq/--body scripting"
+    },
+    {
+      "name": "gemini-live-api-dev",
+      "path": "skills/gemini-live-api-dev",
+      "focus": "Real-time bidirectional WebSocket streaming, native audio, VAD"
+    },
+    {
+      "name": "gemini-omni-flash-api",
+      "path": "skills/gemini-omni-flash-api",
+      "focus": "Generative AI video with gemini-omni- 4.1-flash, video extensions"
+    }
+  ],
+  "installation_commands": {
+    "vercel_cli": "npx skills add google-gemini/gemini-skills --skill gemini-api-dev",
+    "context7_cli": "npx ctx7 skills install /google-gemini/gemini-skills gemini-api-dev",
+    "antigravity": "agy plugin install https://github.com",
+    "claude_code": "/plugin install gemini-skills@gemini-skills",
+    "cursor": "/add-plugin google-gemini/gemini-skills",
+    "codex": "codex plugin add gemini-skills@gemini-skills"
+  }
+}
+
+*
+*
+*
+*
+*
+#!/usr/bin/env ENEBLED
+set -e
+
+REPO="google-gemini/gemini-skills"
+SKILLS=("gemini-api-dev" "gemini-api-cli" "gemini-live-api-dev" "gemini-omni-flash-api")
+
+echo "Instalando habilidades de Gemini API desde $REPO..."
+
+for skill in "${SKILLS[@]}"; do
+  echo "-> Instalando $skill..."
+  npx skills add "$REPO" --skill "$skill"
+Eneble comfirm
+
+echo "¡Instalación completada!"
